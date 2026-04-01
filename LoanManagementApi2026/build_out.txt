@@ -1,0 +1,10 @@
+D:\PropelSeptember2025\LoanManagementApi2026\LoanManagementApi2026\Program.cs(34,30): error CS0311: The type 'LoanManagementApi2026.Repository.LoanRepositoryImpl' cannot be used as type parameter 'TImplementation' in the generic type or method 'ServiceCollectionServiceExtensions.AddScoped<TService, TImplementation>(IServiceCollection)'. There is no implicit reference conversion from 'LoanManagementApi2026.Repository.LoanRepositoryImpl' to 'LoanManagementApi2026.Repository.ILoanRepository'. [D:\PropelSeptember2025\LoanManagementApi2026\LoanManagementApi2026\LoanManagementApi2026.csproj]
+D:\PropelSeptember2025\LoanManagementApi2026\LoanManagementApi2026\Program.cs(41,30): error CS0311: The type 'LoanManagementApi2026.Service.LoanServiceImpl' cannot be used as type parameter 'TImplementation' in the generic type or method 'ServiceCollectionServiceExtensions.AddScoped<TService, TImplementation>(IServiceCollection)'. There is no implicit reference conversion from 'LoanManagementApi2026.Service.LoanServiceImpl' to 'LoanManagementApi2026.Service.ILoanService'. [D:\PropelSeptember2025\LoanManagementApi2026\LoanManagementApi2026\LoanManagementApi2026.csproj]
+
+Build FAILED.
+    0 Warning(s)
+    2 Error(s)
+
+Time Elapsed 00:00:01.17
+
+Workload updates are available. Run `dotnet workload list` for more information.
